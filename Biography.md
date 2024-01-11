@@ -81,3 +81,28 @@ Hired!
  
 
 
+# My Critique of other Bios
+## Aran
+Aran spoke about skills and I understood clearly what those were, in terms of him being both a front-end and back-end developer. He also described his skills using the word enough, try using a term like strong or proficient to describe skills. You also said you showed experience, but indicate where this is shown, was it a link in profile or in cv? I think you could have mentioned skills like teamwork and an example of a project you worked on, as well as some personal aspect about you. Slowing down would be very helpful with clarity of delivery.
+
+## Josmi
+I understand clearly that you are strong in C# and .NET, HTML etc and teamwork, accepting feedback and giving feedback according to what you know, this was a great way of acknowledging that you recognise your shortcomings and value a team. Great that you mentioned that you are open to learning and self-learning and that end-results make you happy. I liked that you mentioned a specific project like the capstone, maybe you can even briefly describe what it was about to really solidify your interview. You have a great skill set, be confident, hired.
+
+## Meet
+You described all your skills I didn’t quite grab what makes you excited, maybe you can speak about the projects you have liked working on and describe them a bit, how you applied the tools for example. I think it could have been a bit more organised and I didn’t get your weakness. You seemed a bit nervous and describing a project is a great way to make you feel more comfortable while letting interviewers know that you know exactly how to apply the tools you know. You mentioned teamwork, try talking about other soft skills.
+
+## Priya
+It was nice that you started by speaking about yourself and your background. You did a great job of describing your skills and talking about how you applied or gained these. But, when talking about your preference for design and less preference for development still be positive about development and don’t outright say you don’t want to do it. Keep focused and be careful to stay on topic.  Great personable interview,  hired. 
+
+## Renu
+You did a good job of explaining your skills and mentioning your background. I would like to hear about a project or projects that you worked on as well as more about your other soft skills. At one point you said “I think I am capable”, be careful to avoid saying that be assertive and say I am confident I can, be confident.  Good that you said you are open to learning.
+
+## Sai
+I understood all that was said and have a good understanding of the skills Sai has. Good that he included background about work experience and how it linked to recently acquired skills.
+I like how you say you work hard and will not stop until you find a solution without being over-confident.
+Information about types of projects you worked on, like a favourite project would have added greatly to your presentation especially what gets you excited, I feel that was missing somewhat. 
+
+
+
+
+

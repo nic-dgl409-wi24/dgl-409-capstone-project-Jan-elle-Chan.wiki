@@ -1,1 +1,2 @@
-Welcome to the dgl-409-capstone-project-Jan-elle-Chan wiki!
+# Important Links
+[AWS Server](https://dgl409.jchandass.imgd.ca/) 

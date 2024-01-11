@@ -1,4 +1,4 @@
-# Biography
+# My Biography
 For this capstone project I will create a tutorial website which provides novice developers with knowledge and examples of UI/ UX design to help them develop websites and applications.
 The tutorials will include 
 •	Principles of UX/UI design

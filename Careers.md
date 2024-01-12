@@ -12,3 +12,8 @@ UX designers design a user’s interaction with a product or service. Specifical
 * https://www.linkedin.com/jobs
 
 
+# Job Outlook
+[Labour market information - Explore the market - Job Bank](https://www.jobbank.gc.ca/trend-analysis)
+[Web Designer - Graphic Design in British Columbia | Job prospects - Job Bank](https://www.jobbank.gc.ca/marketreport/outlook-occupation/5741/BC)
+The job outlook for this job in British Colummbia is average to below average for this job with a median wage of 31.25
+

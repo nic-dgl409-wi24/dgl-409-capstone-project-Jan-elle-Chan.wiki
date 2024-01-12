@@ -41,3 +41,5 @@ The job outlook for this job in British Columbia is average to below average for
 * Experience in video or photography – shooting & editing
 * Social media experience & familiarity with major media platforms
 
+I feel confident that I have the required skills for this job. Working for an agency that has multiple clients will increase my exposure and skillset. The company ad also says that they are interested in their employees’ personal and professional growth, which is exciting. I do have gaps with my lack of knowledge in photography and video editing but since these are the only areas, I hope that my application will be successful.
+

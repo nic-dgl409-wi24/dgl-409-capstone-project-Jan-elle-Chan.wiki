@@ -5,10 +5,10 @@ This NOC category is quite broad it includes medical illustrators, graphic desig
 UX designers design a user’s interaction with a product or service. Specifically, it can be to design a website or app, focusing on how user would mov through the website or app to accomplish a task.
 
 # Job search sites
-https://www.bcjobs.ca/
-https://www.jobbank.gc.ca/jobsearch/
-https://ca.indeed.com/
-https://www.glassdoor.ca/
-https://www.linkedin.com/jobs
+* https://www.bcjobs.ca/
+* https://www.jobbank.gc.ca/jobsearch/
+* https://ca.indeed.com/
+* https://www.glassdoor.ca/
+* https://www.linkedin.com/jobs
 
 

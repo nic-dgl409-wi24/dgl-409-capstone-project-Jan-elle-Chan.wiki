@@ -35,7 +35,7 @@ The job outlook for this job in British Columbia is average to below average for
 * Confident multi-tasking in a fast-paced, deadline-oriented environment
 * Solid design and conceptual skills with an acute interest in current design trends
 * Excited by and fluent in web and social media trends and best practices
-* Some “Great-to-haves”:
+## Some “Great-to-haves”:
 * Web design chops, UX knowledge and experience in coding
 * Experience in video or photography – shooting & editing
 * Social media experience & familiarity with major media platforms

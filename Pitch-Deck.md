@@ -19,5 +19,21 @@ People with little or no UX design experience:
 The website will
 * Walk the user through the design process stages
 * Provide examples of various UX design techniques and tools to be used at each stage as well as rationale for use of each technique or tool, so the user can decide which is best suited to their needs.
-* Explain how various graphics should be developed, ste-by-step, example how to create a good user story or POV
+* Explain how various graphics should be developed, step-by-step, example how to create a good user story or POV
+
+## Target Market
+Anyone interested in learning about UX design or doing UX design for a project, particularly:
+* UX design students
+* Developers with little experience in UX design
+* Novice UX designers
+* UX designers looking for a different perspective
+
+## Competition
+[HECMontrealX: UX Design | edX](https://www.edx.org/learn/ux-design/hec-montreal-ux-design?index=product&queryID=9c27b0e67059cda7d457e0b17af0166c&position=1&results_level=first-level-results&term=ux+design&objectID=course-cefc890d-8fba-4b33-8e51-421806c7ad47&campaign=UX+Design&source=edX&product_category=course&placement_url=https%3A%2F%2Fwww.edx.org%2Fsearch)
+[Digital Skills: User Experience - Online Course - FutureLearn](https://www.futurelearn.com/courses/digital-skills-user-experience)
+[Google UX Design Professional Certificate | Coursera](https://www.coursera.org/google-certificates/ux-design-certificate?utm_source=google&utm_medium=institutions&utm_campaign=sou--bing__med--organic-search__cam--gwgsite__con--null__ter--null)
+
+
+
+
 

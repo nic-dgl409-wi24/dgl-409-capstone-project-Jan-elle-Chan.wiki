@@ -62,6 +62,12 @@ Cons
 * Self-paced
 * Pay for time taken, so speed determines cost
 
+
+### What makes this tutorial different?
+Driven by data from UX design students and novice designers and tested by them
+Content created by an educator with years of experience in lesson planning, creation and delivery
+
+
 ## The Designer
 A recent student herself, Janelle wanted a one-stop shop for her UX design information and clear guidelines on how to bring it all together. Having navigated several projects and years of teaching experience, she is well equipped to create engaging and useful content.
 

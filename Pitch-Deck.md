@@ -67,7 +67,7 @@ A recent student herself, Janelle wanted a one-stop shop for her UX design infor
 
 
 ## The Product
-* A simple, concise tutorial that:
+A simple, concise tutorial that:
 * Provides guidelines for all stages of the design thinking process, particularly ideation
 * Has clean and minimalist design since there will be lots of images on it 
 * Utilises multiple media types for displaying content: video walkthroughs, step-by-step text instructions, images, thereby facilitating different learning styles

@@ -66,6 +66,12 @@ Cons
 A recent student herself, Janelle wanted a one-stop shop for her UX design information and clear guidelines on how to bring it all together. Having navigated several projects and years of teaching experience, she is well equipped to create engaging and useful content.
 
 
+## The Product
+* A simple, concise tutorial that:
+* Provides guidelines for all stages of the design thinking process, particularly ideation
+* Has clean and minimalist design since there will be lots of images on it 
+* Utilises multiple media types for displaying content: video walkthroughs, step-by-step text instructions, images, thereby facilitating different learning styles
+* Option to access more detail if user desires
 
 
 

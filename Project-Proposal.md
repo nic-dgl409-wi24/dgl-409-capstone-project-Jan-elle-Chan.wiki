@@ -26,7 +26,53 @@ implementing wonderful features. However, projects are built for
 users and without user input from early on, developers can actually
 solve the wrong problem.
 
-Add statistics here
+## The Problem
+The problem can be decomposed in the following way:
+* Aspects of the design process are ambiguous. What comes next? Which tools or techniques do I use and when? 
+* Development of some graphics like user flows can be challenging
+* Process is time consuming, research to find information on best practice or how to create a type of graphic takes time, it would be better if everything is in one place
+* Problems coming up with ideas
+* Other tutorials have large volumes of material, come with considerable time or monetary investment
+
+## Solution
+### Vision Statement
+To help UX designers to work efficiently and create engaging and user-centred digital products.
+To realise this we will develop an easy-to-use tutorial website that will
+* Walk the user through the design thinking stages
+* Provide user with examples of various UX design techniques and tools to be used at each stage as well as rationale for their use, so the user can decide which is best suited to their needs.
+* Explain how various graphics should be developed, step-by-step, example how to create a good user story or POV
+* Provide this tutorial at no cost, generate funds through ads, user donations
+
+### Product Overview – what features will the website have?
+* Use clear and simple language
+* Provides guidelines for all stages of the design thinking process, particularly ideation
+* Has clean and minimalist design since there will be lots of images on it 
+* Utilises multiple media types for displaying examples of tools and techniques, their application and steps on how to create them: video walkthroughs, step-by-step text instructions, images, thereby facilitating different learning styles
+* Gives the user the option to access more detail if they so desire
+
+Deliverables and Goals
+1.	User stories, User journey map, Affinity diagram
+2.	Content Strategy
+3.	Moodboard
+4.	Site Map
+5.	Wireframes/ Prototypes
+6.	Minimum Viable Product
+7.	Test Plan
+8.	Tutorial website
+9.	Project Timeline
+
+Key Milestones
+* January 25th, 2024		Project Proposal Presentation
+* February 5th, 2024		MVP
+* March 25th, 2024		Complete Site
+* April 8th, 2024		Final Presentation
+Site with revisions and supporting documentation
+
+ 
+
+
+
+
 
 User experience (UX) design is concerned with the user’s entire
 experience from their entry into the system to their exit: basically

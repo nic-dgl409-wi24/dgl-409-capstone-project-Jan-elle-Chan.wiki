@@ -43,6 +43,74 @@ I got a clearer idea of the app when you spoke about the competitors. Will each 
 Larger competitors like Fiverr and Upwork. Not sure how you going to make it different, maybe open up to employers and free-lancers in BC.
 I wasn’t clear on the functionality from the first part of presentation.
 
+#Critique of My Proposal
+## Aran
+Your UX design project proposal is strong, but highlighting its unique features against existing platforms could strengthen its appeal. Consider adding interactive elements for a more engaging learning experience. Implementing a moderation system for user uploads will ensure content quality. Additionally, exploring diverse funding options and providing real-time communication channels for user support would enhance the project's overall effectiveness.
+
+## Josmi
+* Users- Difficulty in implementing ideas.
+* Develop an easy-to-use tutorial.
+* Included biography.
+* Target market- UX design students and upcoming students
+* Her website will be clean and simple.
+Recordings
+Accuracy and update version should be verified.
+Email monitoring
+
+
+## Brad
+Contribution: UX for novices; no monetary investment, simple presentation of overwhelming content.  Students have trouble making progress.
+Target: easy to use tutorial website for novice students and designers
+Website: clean minimal design; videos, text, graphics
+Team: experience as educator
+Competitors: Career Foundry (free course), more detailed, separate pages
+This approach: data driven; developed by educator with yers of experience in lesson creation and delivery
+Blog tutorial, not eLearning.  Supported through ads and donations.
+Tech stack: HTML, CSS, JavaScript
+No peer review?  No interaction plan?
+
+
+## Priya
+Love presentation style.
+Good Confidence.
+Clean presentation
+ 
+Content: Too many points on the screen
+The target market screen theme looks like it doesn’t belong to the whole deck.
+ 
+My only concern is how will anyone at all know what they are doing is correct? And who will be monitoring email if this is going to be free? And self paced and monitoring emails might not work as people live in different timezones…and image just a  large number of audience for this…
+ 
+Maybe delovping this for  a small community would be the way to go.
+
+## Narendra
+•	Good research about competitive
+•	It looks like self learning
+•	It looks like set of particular concepts and technology
+•	one can learn every thing at one place by visiting this web app
+•	No need to search different platforms for same topic or technology
+cons-
+•	have to verify that content is verified or not
+•	don't know wheather it is written by experienced or just a researcher
+
+## Sai
+How one can know that the generated content is genuine.
+Need reviewer for the generated content.
+Will be better if there are any communication channels.
+
+## Renu
+•	It’s a good idea.
+•	Helping the people who has trouble in generating ideas in ui/ux.
+•	Interviewed a student, that’s really good.
+•	Who is helping to make the video? Any Industry expert helping?
+•	Included all the details in the slide problem, solution, profile, target users etc,
+•	What is the benefit for people who helps you to make the video?
+
+## Meet
+•	The UX design project proposal is comprehensive and well-structured, outlining key elements effectively.
+•	The overall concept is solid, addressing the core needs of users in the proposed platform.
+
+
+
 
 
  

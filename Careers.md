@@ -4,7 +4,7 @@
 This NOC category is quite broad it includes medical illustrators, graphic designers, animators. There is no NOC code specifically for UX designers or UI designers.
 UX designers design a user’s interaction with a product or service. Specifically, it can be to design a website or app, focusing on how user would move through the website or app to accomplish a task. UX design requires a great deal of research, development of user personas and stories, prototyping and testing. I feel confident enough in my design skills and knowledge to perform well in this job.
 
-
+![Image of job NOC and descriptions](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Jan-elle-Chan/blob/main/ProjectDocumentation/DocumentationImages/classNOCs.png)
 # Job search sites
 * https://www.bcjobs.ca/
 * https://www.jobbank.gc.ca/jobsearch/

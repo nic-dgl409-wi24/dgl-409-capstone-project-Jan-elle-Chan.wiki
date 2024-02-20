@@ -1,10 +1,13 @@
 For this project the following user research activities will be undertaken, some of them have already been completed.
 ## Completed Activities (See below)
-* Survey
-* Brainstorming
-* Affinity Diagram
+### Survey
+A brief survey was conducted to help identify what issues students had with UX design/ the design thinking process
+
+### Brainstorming
+![Ideation JamBoard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Jan-elle-Chan/blob/main/ProjectDocumentation/DocumentationImages/Jamboard%20Ideation.png)
+### Affinity Diagram
 ![Affinity Chart](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Jan-elle-Chan/blob/main/ProjectDocumentation/DocumentationImages/Jamboard%20Affinity.png)
-* User stories
+### User stories
 
 ## Activities to be completed
 * Low fidelity wireframes

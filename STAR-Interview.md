@@ -17,7 +17,7 @@ After meeting with staff, a training committee was set up which I chaired, consi
 
 ### What was the outcome?
 The outcome was successful since the school was able to successfully implement online learning using Google Workspace (including Forms, Docs and JamBoards) and Zoom. 
-<p>There were many challenges: <p>
+There were many challenges: 
 * Scheduling meetings around trainers’ and teachers’ schedules - we assigned individual trainers to each teacher, teachers who needed more support were assigned to parents with more time
 * Developing training material – I had to make multiple iterations, stepping back and changing my language, adding annotated screenshots and videos with successive iterations
 * The biggest challenge was helping some teachers on their learning journey as they experienced frustration. I had teachers who wanted  to continue teaching on a whiteboard or who did not like being on camera, or having more meetings – I focused on asking trainers to be as supportive and encouraging as possible and realized the need to get the principal on board, the biggest win for me was helping them move to concise meeting formats with timed allocations and actionable points

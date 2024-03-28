@@ -1,9 +1,9 @@
-Site: https://dgl123.jchandass.imgd.ca/Milestone4/FindTutor/index.php
+**Site**: https://dgl123.jchandass.imgd.ca/Milestone4/FindTutor/index.php
 Even though my capstone is deployed on AWS, I chose to try a site that was functional. I used the site from my PHP project.
 
 The tasks given were
-•	Find a tutor for secondary level science in the afternoon, in-person
-•	Login
+* Find a tutor for secondary level science in the afternoon, in-person
+* Login
 
 The clarity installation worked, I pasted the code into the header of index.php on my local file then uploaded it to cpanel, to replace the previous index.php.
 <br><br><br>

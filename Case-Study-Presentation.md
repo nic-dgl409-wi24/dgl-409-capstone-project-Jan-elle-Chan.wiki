@@ -60,7 +60,7 @@ Images of Design Thinking
 * The questions were grouped in sections: navigation, content, consistency and accessibility.
 * Usability testing was also conducted, where users were given specific tasks to complete and observed. Users also had the opportunity to give open feedback on improvements that could be made. One of the tasks was: 
 
-## Feedback
+#### Test Feedback
 Content was deemed clear and concise, but improvements are suggested for section headings and labels.
 Navigation enhancements were recommended, such as using sub-menus or drop-downs for better organization.
 Site accessibility issues were noted, including the lack of image captions, small text size, and low text contrast in the header.
@@ -81,9 +81,9 @@ _Add screenshots of Grav, different views_
 In completing this project, I had the opportunity to challenge myself by applying the design thinking process to a project. Through my research for the tutorial I learnt much more about the process and as the project drew to a close it gave me a deeper understanding of how stages are really non-linear and iterative. The tutorial also turned out to be a great vehicle to give an insight into some of my projects completed during my studies at NIC. I hope that other students will find the tutorial helpful and I would like to develop it further in the future.
 
 ## Links
-[Jan-elle-Chan/409Capstone (github.com) project files/ code](https://github.com/Jan-elle-Chan/409Capstone) 
- [Wiki (github.com)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Jan-elle-Chan/wiki)
- [AWS(imgd.ca)](https://dgl409.jchandass.imgd.ca/dtSimplified/)
+* [Jan-elle-Chan/409Capstone (github.com) project files/ code](https://github.com/Jan-elle-Chan/409Capstone) 
+* [Wiki (github.com)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Jan-elle-Chan/wiki)
+* [AWS(imgd.ca)](https://dgl409.jchandass.imgd.ca/dtSimplified/)
 
 
 
